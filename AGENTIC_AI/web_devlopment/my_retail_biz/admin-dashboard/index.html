@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog Admin | Saukhilal Paan Bhandar</title>
+  <link rel="stylesheet" href="/admin-dashboard/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">M</span><span><strong>Saukhilal Paan Bhandar</strong><small>Catalog admin</small></span></a>
+    <nav><a class="active" href="#catalog">Products</a><a href="/" target="_blank">View website</a></nav>
+  </aside>
+  <main>
+    <header class="topbar"><div><p>Catalog management</p><h1>Products</h1></div><button class="primary" type="button" id="add-product">＋ Add product</button></header>
+    <section class="stats">
+      <article><span>Total products</span><strong id="total-count">0</strong></article>
+      <article><span>In stock</span><strong id="stock-count">0</strong></article>
+      <article><span>Latest arrivals</span><strong id="latest-count">0</strong></article>
+    </section>
+    <section class="catalog" id="catalog">
+      <div class="catalog-toolbar"><label><span>Search</span><input id="search" type="search" placeholder="Search product name"></label><label><span>Category</span><select id="filter-category"><option>All categories</option><option>Paan Products</option><option>Agarbatti</option><option>Dhoop</option><option>Essence / Fragrances</option></select></label></div>
+      <div class="product-table"><div class="table-head"><span>Product</span><span>Category</span><span>Price</span><span>Status</span><span>Actions</span></div><div id="product-list"></div></div>
+    </section>
+  </main>
+
+  <div class="drawer" id="product-drawer" aria-hidden="true">
+    <button class="drawer-backdrop" type="button" aria-label="Close form"></button>
+    <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="form-title">
+      <header><div><p id="form-kicker">Catalog</p><h2 id="form-title">Add product</h2></div><button class="close" type="button" aria-label="Close">×</button></header>
+      <form id="product-form">
+        <input type="hidden" id="product-id">
+        <label>Product image(s)<div class="upload-zone" id="upload-zone"><input type="file" id="image-files" accept="image/png,image/jpeg,image/webp" multiple><strong>Choose images</strong><span>PNG, JPG or WEBP</span></div><div class="image-preview" id="image-preview"></div></label>
+        <label>Product name<input id="name" required maxlength="80" placeholder="Example: Royal Mogra Agarbatti"></label>
+        <div class="form-row"><label>Price (₹)<input id="price" required type="number" min="0" step="1" placeholder="120"></label><label>Category<select id="category" required><option>Paan Products</option><option>Agarbatti</option><option>Dhoop</option><option>Essence / Fragrances</option></select></label></div>
+        <label>Description<textarea id="description" rows="4" maxlength="400" placeholder="Describe the product, fragrance or preparation..."></textarea></label>
+        <div class="form-row"><label>Availability<select id="availability"><option>Available</option><option>Out of stock</option></select></label><label class="toggle-row"><input id="latest" type="checkbox"><span><strong>Latest arrival</strong><small>Show at the top and add a NEW badge</small></span></label></div>
+        <div class="form-actions"><button class="secondary" type="button" id="cancel-form">Cancel</button><button class="primary" type="submit" id="save-product">Save product</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/admin-dashboard/app.js" defer></script>
+</body>
+</html>

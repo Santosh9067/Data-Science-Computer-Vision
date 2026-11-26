@@ -1,0 +1,12 @@
+{
+  "name": "my-retail-biz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python backend/server.py",
+    "dev": "python backend/server.py",
+    "build": "python scripts/build_pages.py",
+    "pages:dev": "npm run build && wrangler pages dev public --d1=DB --r2=PRODUCT_IMAGES",
+    "pages:deploy": "npm run build && wrangler pages deploy public --project-name=saukhilal-paan-bhandar"
+  }
+}

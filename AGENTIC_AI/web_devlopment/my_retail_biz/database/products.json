@@ -1,0 +1,80 @@
+[
+  {
+    "id": "special-meetha-paan",
+    "name": "Special Meetha Paan",
+    "price": 60,
+    "category": "Paan Products",
+    "description": "Freshly prepared on demand with a fragrant sweet blend.",
+    "availability": "Available",
+    "latest": true,
+    "createdAt": "2026-11-24T09:00:00.000Z",
+    "images": [
+      "/product-images/paan.svg"
+    ]
+  },
+  {
+    "id": "royal-mogra-incense",
+    "name": "Royal Mogra Agarbatti",
+    "price": 120,
+    "category": "Agarbatti",
+    "description": "A rich mogra fragrance for peaceful evenings and daily rituals.",
+    "availability": "Available",
+    "latest": true,
+    "createdAt": "2026-11-23T09:00:00.000Z",
+    "images": [
+      "/product-images/incense.svg"
+    ]
+  },
+  {
+    "id": "sandalwood-dhoop",
+    "name": "Sandalwood Premium Dhoop",
+    "price": 180,
+    "category": "Dhoop",
+    "description": "Traditional dhoop with a warm, grounding sandalwood aroma.",
+    "availability": "Available",
+    "latest": true,
+    "createdAt": "2026-11-22T09:00:00.000Z",
+    "images": [
+      "/product-images/dhoop.svg"
+    ]
+  },
+  {
+    "id": "royal-rose-attar",
+    "name": "Royal Rose Attar",
+    "price": 250,
+    "category": "Essence / Fragrances",
+    "description": "Alcohol-free attar inspired by fresh Indian roses.",
+    "availability": "Available",
+    "latest": false,
+    "createdAt": "2026-11-20T09:00:00.000Z",
+    "images": [
+      "/product-images/attar.svg"
+    ]
+  },
+  {
+    "id": "rose-room-freshener",
+    "name": "Rose Room Freshener",
+    "price": 160,
+    "category": "Essence / Fragrances",
+    "description": "A gentle rose fragrance to refresh rooms and wardrobes.",
+    "availability": "Available",
+    "latest": false,
+    "createdAt": "2026-11-19T09:00:00.000Z",
+    "images": [
+      "/product-images/freshener.svg"
+    ]
+  },
+  {
+    "id": "floral-pocket-perfume",
+    "name": "Floral Pocket Perfume",
+    "price": 90,
+    "category": "Essence / Fragrances",
+    "description": "Compact floral perfume for a fresh note throughout the day.",
+    "availability": "Out of stock",
+    "latest": false,
+    "createdAt": "2026-11-18T09:00:00.000Z",
+    "images": [
+      "/product-images/perfume.svg"
+    ]
+  }
+]
